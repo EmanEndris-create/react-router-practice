@@ -1,0 +1,43 @@
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:25px;
+    line-height:1.7;
+}
+
+button{
+    padding:12px 30px;
+    border:none;
+    background:dodgerblue;
+    color:white;
+    cursor:pointer;
+}
+
+.hero-image img{
+    border-radius:15px;
+}
+
+.services{
+    padding:80px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:40px;
+}

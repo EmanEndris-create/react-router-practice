@@ -1,0 +1,10 @@
+.page{
+    padding:80px;
+}
+
+.page input,
+.page textarea{
+    width:100%;
+    padding:12px;
+    margin:15px 0;
+}

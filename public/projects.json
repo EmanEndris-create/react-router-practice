@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "title": "Chatbot",
+    "description": "React chatbot project."
+  },
+  {
+    "id": 2,
+    "title": "Task Manager",
+    "description": "Node + PostgreSQL application."
+  },
+  {
+    "id": 3,
+    "title": "Portfolio",
+    "description": "Responsive personal website."
+  }
+]
